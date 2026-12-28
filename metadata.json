@@ -1,0 +1,6 @@
+{
+  "name": "Calibre — Unit Converter",
+  "description": "Precision unit converter for length (meters, kilometers, and more), weight, volume, time, and temperature with live comparison tables, formulas, and saved history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
